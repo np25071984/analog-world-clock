@@ -6,7 +6,7 @@ A KDE Plasma 6 widget that shows a row of analog clocks, one for each time zone 
 - One row, one column or a grid, and the widget keeps the shape of its clocks when you resize it: drag a side and the other side follows, so there is no empty space around them (the corner handles are hidden for this)
 - Looks like Plasma's own Analog Clock, with a choice of face: light by day and dark at night, always light, always dark, or your Plasma theme's clock
 - Transparent background on the desktop, like the Analog Clock (turn the background on with **Show Background** in edit mode)
-- City name and digital time under each clock, with +1 or −1 when the date differs from yours
+- City name under each clock, and optionally the digital time, with +1 or −1 when the date differs from yours; an optional second hand
 - Works on the desktop and in a panel
 - Every copy of the widget has its own settings, so you can place several on different desktops or screens
 ## Install
