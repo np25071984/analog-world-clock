@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Nikolai Poriadin"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "A row of analog clocks, one for each time zone you choose",
+        "EnabledByDefault": true,
+        "Icon": "preferences-system-time",
+        "Id": "io.github.np25071984.analogworldclock",
+        "License": "GPL-2.0-or-later",
+        "Name": "Analog World Clock",
+        "Version": "1.0.0",
+        "Website": "https://github.com/np25071984/analog-world-clock"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
