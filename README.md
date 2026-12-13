@@ -1,5 +1,6 @@
 # Analog World Clock
 A KDE Plasma 6 widget that shows a row of analog clocks, one for each time zone you choose, like the clocks on an airport wall.
+![Four clocks for Los Angeles, New York, London and Tokyo on the desktop, with Tokyo's dark night face](docs/screenshot.png)
 ## Features
 - Up to 12 clocks, each with its own time zone and an optional custom name
 - One row, one column or a grid, and the widget keeps the shape of its clocks when you resize it: drag a side and the other side follows, so there is no empty space around them (the corner handles are hidden for this)
