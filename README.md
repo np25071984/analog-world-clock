@@ -11,6 +11,7 @@ A KDE Plasma 6 widget that shows a row of analog clocks, one for each time zone 
 - Every copy of the widget has its own settings, so you can place several on different desktops or screens
 ## Install
 From Plasma: right-click the desktop, choose **Add or Manage Widgets… → Get New Widgets… → Download New Plasma Widgets**, and search for "Analog World Clock".
+From the KDE Store: download the `.plasmoid` file from [store.kde.org/p/2384367](https://store.kde.org/p/2384367/).
 From a `.plasmoid` file:
 ```sh
 kpackagetool6 --type Plasma/Applet --install analog-world-clock-1.0.0.plasmoid
